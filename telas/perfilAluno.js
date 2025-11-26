@@ -94,7 +94,7 @@ export default function PerfilAlunoScreen() {
     const handleBack = () => navigation.goBack();
     
     const handleViewResults = () => {
-        const url = 'https://docs.google.com/forms/d/1YpTalD1m3qYppO22-JxxJR3Av4_1kf4YNigDeaDI9yI/edit#responses';
+        const url = 'https://docs.google.com/spreadsheets/d/1fgroHk2xFhtCZDi-Mh07ooRJPe1t4cAmKSixgCPiRUc/edit?usp=sharing';
         Linking.openURL(url).catch(err => console.error("Couldn't load page", err));
     };
 

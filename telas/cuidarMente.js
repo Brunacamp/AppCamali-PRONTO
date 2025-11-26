@@ -23,7 +23,7 @@ const CuidarMenteScreen = () => {
     // Usa 'navigate' para voltar à tela 'BemEstarMental' e garantir que o retorno seja o correto, 
     // em vez de apenas depender de goBack() que pode levar à tela inicial.
     // IMPORTANTE: Substitua 'BemEstarMental' pelo NOME DA ROTA que você usa no seu Stack Navigator.
-    const handleBack = () => navigation.navigate('BemEstarMental'); 
+    const handleBack = () => navigation.navigate('BemEstar'); 
 
     return (
         <SafeAreaView style={styles.safeArea}>
